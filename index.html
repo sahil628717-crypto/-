@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>अमित ट्रेडर्स - किराना स्टोर</title>
+<style>
+  body {
+    margin: 0;
+    font-family: "Noto Sans Devanagari", sans-serif;
+    background: #f9f9f9;
+    color: #333;
+  }
+  header {
+    background: #ffffff;
+    padding: 15px 20px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  }
+  header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: #2c3e50;
+  }
+  header p {
+    margin: 5px 0 0;
+    font-size: 1.1rem;
+    color: #666;
+  }
+  .btn-whatsapp {
+    display: inline-block;
+    margin: 15px 0 0;
+    background-color: #25D366;
+    color: white;
+    font-weight: 600;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    box-shadow: 0 5px 15px rgba(37,211,102,0.4);
+  }
+  main {
+    padding: 15px 10px;
+  }
+  .products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(140px,1fr));
+    gap: 15px;
+  }
+  .product-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  }
+  .product-card img {
+    width: 100%;
+    max-height: 120px;
+    object-fit: contain;
+    background: #fafafa;
+    padding: 10px;
+  }
+  .product-card h3 {
+    margin: 8px 0 4px;
+    font-size: 1rem;
+  }
+  .product-card p {
+    margin: 0;
+    color: #27ae60;
+    font-weight: 600;
+  }
+  footer {
+    background: #ffffff;
+    padding: 12px 20px;
+    text-align: center;
+    border-top: 1px solid #eee;
+    font-size: 0.95rem;
+    color: #555;
+  }
+  footer p {
+    margin: 5px 0;
+  }
+  @media (max-width: 400px) {
+    header h1 {
+      font-size: 1.4rem;
+    }
+    .btn-whatsapp {
+      font-size: 1rem;
+      padding: 10px 20px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>अमित ट्रेडर्स</h1>
+  <p>अमित ट्रेडर्स – किराना स्टोर, yahan daily use का सब कुछ मिलता है</p>
+  <a class="btn-whatsapp" href="https://wa.me/916200007861" target="_blank" rel="noopener">
+    Call Now / Order on WhatsApp
+  </a>
+</header>
+
+<main>
+  <section class="products" aria-label="Products list">
+    <!-- Product 1 Rice -->
+    <article class="product-card">
+      <img src="https://via.placeholder.com/150?text=Chawal" alt="Rice (Chawal)" />
+      <h3>चावल</h3>
+      <p>₹60 प्रति किग्रा</p>
+    </article>
+
+    <!-- Product 2 Wheat Flour -->
+    <article class="product-card">
+      <img src="https://via.placeholder.com/150?text=Aata" alt="Wheat Flour (Aata)" />
+      <h3>आटा</h3>
+      <p>₹55 प्रति किग्रा</p>
+    </article>
+
+    <!-- Product 3 Sugar -->
+    <article class="product-card">
+      <img src="https://via.placeholder.com/150?text=Cheeni" alt="Sugar (Cheeni)" />
+      <h3>चीनी</h3>
+      <p>₹45 प्रति किग्रा</p>
+    </article>
+
+    <!-- Product 4 Salt -->
+    <article class="product-card">
+      <img src="https://via.placeholder.com/150?text=Namak" alt="Salt (Namak)" />
+      <h3>नमक</h3>
+      <p>₹20 प्रति किग्रा</p>
+    </article>
+
+    <!-- Product 5 Cooking Oil -->
+    <article class="product-card">
+      <img src="https://via.placeholder.com/150?text=Tel" alt="Cooking Oil (Tel)" />
+      <h3>तेल</h3>
+      <p>₹150 प्रति लीटर</p>
+    </article>
+
+    <!-- Product 6 Tea -->
+    <article class="product-card">
+      <img src="https://via.placeholder.com/150?text=Chai+Patti" alt="Tea (Chai Patti)" />
+      <h3>चाय पत्ती</h3>
+      <p>₹120 (250g)</p>
+    </article>
+
+    <!-- Product 7 Biscuit Pack -->
+    <article class="product-card">
+      <img src="https://via.placeholder.com/150?text=Biscuit+Pack" alt="Biscuit Pack" />
+      <h3>बिस्कुट पैक</h3>
+      <p>₹10</p>
+    </article>
+
+    <!-- Product 8 Soap -->
+    <article class="product-card">
+      <img src="https://via.placeholder.com/150?text=Soap" alt="Soap" />
+      <h3>साबुन</h3>
+      <p>₹35</p>
+    </article>
+
+    <!-- Product 9 Shampoo Sachet -->
+    <article class="product-card">
+      <img src="https://via.placeholder.com/150?text=Shampoo" alt="Shampoo Sachet" />
+      <h3>शैम्पू सैशे</h3>
+      <p>₹2</p>
+    </article>
+
+    <!-- Product 10 Detergent Powder -->
+    <article class="product-card">
+      <img src="https://via.placeholder.com/150?text=Detergent+Powder" alt="Detergent Powder" />
+      <h3>डिटर्जेंट पाउडर</h3>
+      <p>₹90 (1kg)</p>
+    </article>
+
+    <!-- Product 11 Dal (Arhar) -->
+    <article class="product-card">
+      <img src="https://via.placeholder.com/150?text=Dal+Arhar" alt="Dal (Arhar)" />
+      <h3>दाल (अरहर)</h3>
+      <p>₹140 प्रति किग्रा</p>
+    </article>
+
+    <!-- Product 12 Masala Pack -->
+    <article class="product-card">
+      <img src="https://via.placeholder.com/150?text=Masala+Pack" alt="Masala Pack" />
+      <h3>मसाला पैक</h3>
+      <p>₹30</p>
+    </article>
+
+    <!-- Product 13 Milk Packet -->
+    <article class="product-card">
+      <img src="https://via.placeholder.com/150?text=Milk+Packet" alt="Milk Packet" />
+      <h3>दूध पैकेट</h3>
+      <p>₹60</p>
+    </article>
+
+    <!-- Product 14 Bread -->
+    <article class="product-card">
+      <img src="https://via.placeholder.com/150?text=Bread" alt="Bread" />
+      <h3>ब्रेड</h3>
+      <p>₹40</p>
+    </article>
+
+    <!-- Product 15 Cold Drink -->
+    <article class="product-card">
+      <img src="https://via.placeholder.com/150?text=Cold+Drink" alt="Cold Drink" />
+      <h3>कोल्ड ड्रिंक</h3>
+      <p>₹20</p>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <p>फोन नंबर: 6200007861</p>
+  <p>पता: करनामेपुर, बिहार</p>
+  <p>होम डिलीवरी उपलब्ध – अभी कॉल करें</p>
+</footer>
+
+</body>
+</html>
